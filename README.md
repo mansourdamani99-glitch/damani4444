@@ -542,7 +542,7 @@
 
 <script>
     // Google Sheets Web App URL
-    const GOOGLE_SHEETS_URL = 'https://script.google.com/macros/s/AKfycbxuCURPGs_CW_I6Lg22uCXtREWHGbWGlthVcNnyAZJSXUKJmFfeIK-vOl1TaYfOWQFDUA/exec';
+    const GOOGLE_SHEETS_URL = 'https://script.google.com/macros/s/AKfycbz8DV2_voNWrm1Tg5dB-H3nL54POMXJGl0YunJ85zuUJWPJ_U0WarggTBLt4Q74YlgQxA/exec';
     
     let currentUser = null;
     
